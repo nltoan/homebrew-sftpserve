@@ -1,6 +1,6 @@
 cask "sftpserve" do
-  version "1.0.12"
-  sha256 "3d19a031844efece01827db580e212c40276861d734e06872f00010decabcf7b"
+  version "1.0.13"
+  sha256 "36a5d34ab3d3b02b00775cb92a6b293cf6c4b23022f64514d5d345797d9936da"
 
   url "https://downloads.sftpserve.com/#{version}/SFTPServe-desktop-#{version}-macos-universal.dmg"
   name "SFTPServe"
